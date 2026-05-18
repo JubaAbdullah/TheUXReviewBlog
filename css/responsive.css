@@ -1,0 +1,109 @@
+@media only screen and (max-width: 1023px) {
+  .container {
+    width: 95%;
+  }
+  /* style Navbar */
+  .navbar .navbar-content {
+    flex-direction: column;
+    padding: 10px 0px;
+    gap: 10px;
+  }
+  /* Style Hero Section */
+  .hero {
+    padding-top: 200px;
+  }
+  .hero::before {
+    top: 100px;
+  }
+  .hero .hero-section {
+    flex-direction: column;
+  }
+  .hero .hero-section .hero-content {
+    width: 100%;
+  }
+  .hero .hero-section .hero-image {
+    width: 100%;
+    align-items: center;
+    margin-block: 20px;
+  }
+  .hero .hero-section .hero-image div {
+    transform: rotate(0deg);
+  }
+  .hero .hero-section .hero-image::before {
+    top: -8px;
+    right: -10px;
+    padding: 6px 15px;
+  }
+  .hero .hero-section .hero-image img {
+    width: 100%;
+  }
+  /*  Style latestArticles Section  */
+  .latestArticles .articles-content {
+    flex-direction: column;
+  }
+  .latestArticles .articles-content .articles-left {
+    width: 100%;
+  }
+  .latestArticles .articles-content .articles-left .cards .card {
+    flex-direction: column;
+  }
+  .latestArticles .articles-content .articles-right {
+    margin-top: -50px;
+    width: 100%;
+  }
+  /*  Style Authors Section */
+  .authors .authors-content .body .cards {
+    flex-direction: column;
+  }
+  .authors .authors-content .body .cards .card {
+    width: 100%;
+  }
+  /* Style Community Section */
+  .community .community-content .body {
+    flex-direction: column;
+  }
+  .community .community-content .body .item-1,
+  .community .community-content .body .item-2 {
+    width: 100%;
+  }
+  /* Start Style Footer Section */
+  .footer .footer-content .footer-1 {
+    flex-direction: column;
+  }
+  .footer .footer-content .footer-1 .item-three {
+    width: 100%;
+  }
+  .footer .footer-content .footer-1 .item-three form input,
+  .footer .footer-content .footer-1 .item-three form button {
+    padding: 20px;
+  }
+  .footer-2 {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+}
+
+@media only screen and (min-width: 1023px) and (max-width:1280px) {
+  .container {
+    width: 95%;
+  }
+  /* hero */
+  .hero .hero-section .hero-image::before {
+    top: -8px;
+    right: -10px;
+    padding: 6px 15px;
+  }
+  /* authors */
+  .authors .authors-content .body .cards {
+    flex-wrap: wrap;
+  }
+  .authors .authors-content .body .cards .card {
+    width: 48%;
+  }
+  .footer-2 {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+}
